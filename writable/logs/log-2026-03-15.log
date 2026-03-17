@@ -1,0 +1,420 @@
+CRITICAL - 2026-03-15 17:54:13 --> ParseError: Unmatched '}'
+[Method: GET, Route: admin_home]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('admin_home')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:17 --> ParseError: Unmatched '}'
+[Method: GET, Route: admin_home]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('admin_home')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:18 --> ParseError: Unmatched '}'
+[Method: GET, Route: admin_home]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('admin_home')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:18 --> ParseError: Unmatched '}'
+[Method: GET, Route: admin_home]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('admin_home')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:19 --> ParseError: Unmatched '}'
+[Method: GET, Route: admin_home]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('admin_home')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:21 --> ParseError: Unmatched '}'
+[Method: GET, Route: login]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('login')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:22 --> ParseError: Unmatched '}'
+[Method: GET, Route: contact]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('contact')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:23 --> ParseError: Unmatched '}'
+[Method: GET, Route: contact]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('contact')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:24 --> ParseError: Unmatched '}'
+[Method: GET, Route: contact]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('contact')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:24 --> ParseError: Unmatched '}'
+[Method: GET, Route: contact]
+in APPPATH\Controllers\Portfolio.php on line 36.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\CodeIgniter4\\app\\Controllers\\Portfolio.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('contact')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:42 --> ErrorException: Undefined variable $projects
+[Method: GET, Route: admin_home]
+in APPPATH\Views\admin_home.php on line 91.
+ 1 APPPATH\Views\admin_home.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $projects', 'C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php', 91)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin_home', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(33): view('admin_home')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Portfolio->admin_home()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:54:42 --> ErrorException: Undefined variable $projects
+[Method: GET, Route: admin_home]
+in APPPATH\Views\admin_home.php on line 91.
+ 1 APPPATH\Views\admin_home.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $projects', 'C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php', 91)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin_home', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(33): view('admin_home')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Portfolio->admin_home()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:55:13 --> ErrorException: Undefined variable $projects
+[Method: GET, Route: admin_home]
+in APPPATH\Views\admin_home.php on line 91.
+ 1 APPPATH\Views\admin_home.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $projects', 'C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php', 91)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin_home', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(33): view('admin_home')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Portfolio->admin_home()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:58:10 --> ErrorException: Undefined variable $projects
+[Method: GET, Route: admin_home]
+in APPPATH\Views\admin_home.php on line 91.
+ 1 APPPATH\Views\admin_home.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $projects', 'C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php', 91)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin_home', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(33): view('admin_home')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Portfolio->admin_home()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:58:25 --> ErrorException: Undefined variable $projects
+[Method: GET, Route: admin_home]
+in APPPATH\Views\admin_home.php on line 91.
+ 1 APPPATH\Views\admin_home.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $projects', 'C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php', 91)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\laragon\\www\\CodeIgniter4\\app\\Views\\admin_home.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin_home', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(33): view('admin_home')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Portfolio->admin_home()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:46 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 17:59:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 18:00:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 18:00:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 18:00:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
+CRITICAL - 2026-03-15 18:00:25 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/editable_portfolio.php"
+[Method: GET, Route: admin_home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/editable_portfolio.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/editable_portfolio', [], true)
+ 3 APPPATH\Controllers\Admin.php(35): view('admin/editable_portfolio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\CodeIgniter4\\public\\index.php')
